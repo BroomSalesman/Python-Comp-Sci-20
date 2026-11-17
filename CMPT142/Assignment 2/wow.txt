@@ -1,0 +1,10 @@
+Question 1:
+- I used f format strings which my computer science teacher in highschool taught us as a neat trick so I don't have to convert floats and integers to strings then use concatenation, which makes the code cleaner and easier to read. This improves the aesthetic appeal of the program.
+
+Question 2:
+- I used try and except to make sure that if the user inputs something that returns a value error when the int() function is used, the code isn't terminated due to the error, and instead it just prompts them to enter a valid input. By doing this I removed a simplifying assumption  and handled the resulting added complexity.
+
+- I used the sleep function from the time module to give user a little time to read console text before being prompted to try entering a new number. This improves the user friendliness of the program.
+
+- I added extra conditionals for if the user entered an acceptable integer value but outside of the given 1 and 10 ranges, and I also added a little counter for how many tries it took the user to guess the number, not including invalid attempts from ValueErrors. (This could maybe count as part of my wow factor but I'm not fully sure).
+
