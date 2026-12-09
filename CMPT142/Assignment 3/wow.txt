@@ -1,0 +1,15 @@
+In question 2,
+- I use tuple unpacking to to unpack my test tuples into the function by using *.
+- Example: test = (1, 2 ,3) -> function_3_parameters(*test).
+- This saves me having to assign a variable for each paramter and make the print function look much cleaner due to less variables being called.
+
+- Used basic f-strings to include all variables between one set of quotation marks instead of having to use multiple commas ("test,)
+
+
+IGNORE THIS IF A3Q3 IS NOT SUBMITTED
+Question 3:
+- Made user unable to enter decimal values or negative values for pokemon level using try and except to reprompt user to enter valid value
+- Made a way for user to enter multiple pokemon types
+- Capitalizes and formats pokemon names and types
+- Created functions for acquiring input to make the while loop in which user is prompted to enter pokedex entries look cleaner.
+
