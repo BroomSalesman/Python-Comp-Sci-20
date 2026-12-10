@@ -1,6 +1,11 @@
+Questions 1:
+Added a while loop that lets the user try numbers in the program after the text file of numbers is evaluated, any bonus numbers they want that wasn't in the text file.
+
 Question 2:
 Used var1, var2 = string.split to split the string and assign it to two variables instead of having a list with two sublists. A bonus of using lhs, rhs = string.split("=") is that if there are two equal signs in an equation, the code returns an error stating that the provided was is invalid for the code.
 
-Used try and excepts to handle errors if users entered wrong input for their text file, or their format for the equations in their text files were wrong.
+Used exit to stop loop is user used an incorrectly formatted text file
 
+Both Questions:
+Used try and excepts to handle errors if users entered wrong input for their text file, or their format for the equations in their text files were wrong.
 
