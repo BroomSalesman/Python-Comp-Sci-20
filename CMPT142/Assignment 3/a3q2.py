@@ -26,5 +26,5 @@ def closest_to_zero(num1, num2, num3):
     if closest < 0 and abs(closest) in [num1, num2, num3]:
         closest = closest * -1
 
-    return 0#closest
+    return closest
 
