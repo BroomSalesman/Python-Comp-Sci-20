@@ -41,8 +41,10 @@ def get_equations(file_name):
             expressions.append(left_side.strip())
             constants.append(float(right_side)) # Doesn't need white space as int removes whitespace
 
+        # Exits the program if their system of equations aren't valid or formatted properly
         except ValueError:
             print("Your text file is not formatted properly. Variable should be to the right of the '=' and a constant on the right, and only one '=' can be in each equation.\nAlso make sure you're expressions only use '+' and no '-', as the sign of the coefficient or variable will determine neg or pos values.")
+            exit()
 
     return expressions, constants
 
@@ -107,9 +109,10 @@ def get_coefficients(expressions):
                                 numbers.append(float(term[:i]))
                                 break
 
-                            # Handles coefficients that cannot be converted into numbers
+                            # Exits the program if their system of equations aren't valid or formatted properly
                             except ValueError:
                                 print("Your coefficients couldn't be read. Your coefficient contains something that is not a number.")
+                                exit()
 
             # Adds the list of coefficient from an expression into the list of lists of coefficients of each expression
             coefficients.append(numbers)
@@ -129,5 +132,5 @@ try:
     print(solution)
 
 except:
-    print("Your system of equations couldn't be solved. It's likely because of an error in the text file provided. Check to make sure that each equation has the same number of variables, has only one equal sign, uses only '+' between each term, has no random spaces, only has numbers on the right side of the equation, doesn't have any constants on the left side of the equation etc,")
+    print("Your system of equations couldn't be solved. It's likely because of an error in the text file provided. Check to make sure that each equation has the same number of variables, has only one equal sign, uses only '+' between each term, has no random spaces, your coefficients only contain numbers and can have only one '-' at the start of it, only has numbers on the right side of the equation, doesn't have any constants on the left side of the equation etc.")
 

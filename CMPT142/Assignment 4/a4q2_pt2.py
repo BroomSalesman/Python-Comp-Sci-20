@@ -1,7 +1,7 @@
 from numpy import linalg, array
 
 
-# expressions are the coefficents and their variables, and answers are what they expressions add up to
+# expressions are the coefficents and their variables, and answers are what the expressions add up to
 expressions = array([[2, 1, 3],
               [5, 3, 1],
               [1, 7, 12]])
