@@ -1,7 +1,11 @@
+# Labeeb Farooqi
+# HPO267
+# 11432366
+
 def read_data(filename):
     """ reads in data about treasures.
     Each treasure has a name, value, and weight
-    
+
     filename: string. Name of a CSV file where treasures
         are listed 1 per line.
     return: a list of records (dictionaries). Each record
@@ -17,6 +21,6 @@ def read_data(filename):
         L.append(treasure)
     return L
 
-file = "room1.txt"    
+file = "room1.txt"
 treasures = read_data(file)
 print(treasures)
