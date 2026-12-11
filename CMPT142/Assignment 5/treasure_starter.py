@@ -21,6 +21,36 @@ def read_data(filename):
         L.append(treasure)
     return L
 
+
+
+def best_value(treasures, space):
+
+    # Returns 0 to stop recursive calls since there is no more possibility  are no treasures left, return 0
+    if len(treasures) == 0:
+        return 0
+
+    # Look at the first treasure in the list
+    treasure = treasures[0]
+
+    # Find the best value if we skip this treasure
+    skip_value = best_value(treasures[1:], space)
+
+    # Checks to see if we have enough room to run another take value
+    if treasure["weight"] <= space:
+
+        # Find the value if we take this treasure
+        take_value = treasure["value"] + best_value(
+            treasures[1:], space - treasure["weight"])
+
+        # Return whichever option gives us more money
+        if take_value > skip_value:
+            return take_value
+
+    #Returns the best possible value
+    return skip_value
+
+
+
 file = "room1.txt"
 treasures = read_data(file)
 print(treasures)
