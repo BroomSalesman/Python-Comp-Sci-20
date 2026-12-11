@@ -1,7 +1,11 @@
 
 
 
+
 All three rooms:
 Room 1:	9,200 dollars
 Room 2:	435 dollars
 Room 3:	495 dollars
+
+Increasing storage to 300:
+When I increased the bag size to 300, the function returned $988. The selected treasures weigh 298 kg, so there are 2 kg of unused space. Even though the bag has more capacity, the function cannot find another combination that would increase the total value.

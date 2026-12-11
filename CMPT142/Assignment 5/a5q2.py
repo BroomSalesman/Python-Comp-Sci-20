@@ -24,6 +24,15 @@ def read_data(filename):
 
 
 def best_value(treasures, space):
+    """Returns the max total value of treasures that can fit in the available space.
+
+    Args:
+        treasures (list): A list of treasure dictionaries
+        space (int): The remaining capacity of the bag
+
+    Returns:
+        int: Maximum total value of treasures that can fit
+    """
 
     # Returns 0 to stop recursive calls since there is no more possibility  are no treasures left, return 0
     if len(treasures) == 0:
@@ -51,6 +60,6 @@ def best_value(treasures, space):
 
 
 
-file = "room1.txt"
+file = "room3.txt"
 treasures = read_data(file)
-print(treasures)
+print(treasures, 300)
